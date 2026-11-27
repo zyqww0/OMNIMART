@@ -1,6 +1,7 @@
 const express = require('express')
 const cors = require('cors')
 const morgan = require('morgan')
+const { ensureConnection } = require('./config/db')
 
 const app = express()
 
@@ -9,6 +10,17 @@ app.use(cors({ origin: (process.env.CLIENT_URL || 'http://localhost:5173').split
 app.use(express.json())
 
 app.get('/api/health', (req, res) => res.json({ status: 'ok' }))
+
+// make sure the database is connected before any other route runs
+app.use(async (req, res, next) => {
+    try {
+        await ensureConnection()
+        next()
+    } catch (err) {
+        console.error('Database connection failed:', err.message)
+        res.status(500).json({ error: 'Database connection failed' })
+    }
+})
 
 app.use('/api/auth', require('./routes/auth'))
 app.use('/api/user', require('./routes/user'))
