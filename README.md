@@ -1,4 +1,52 @@
-# Omni-Mart
+# 🛒 Omni-Mart
+
+📎 **Project Name:** Omni-Mart
+
+📌 **Project Overview:**
+Omni-Mart is an e-commerce website where shoppers can browse eight departments, search and sort products, save favourites, fill a cart, create an account and place orders. Cart and wish list are saved in the browser and in the database, so they follow the user to any device.
+
+👥 **Team Members:**
+- Zyad Ashraf
+- Ali Mohsen
+- Abdallah Tarek
+- Mohamed Raaft
+
+🎓 **Instructor:** Hesham Mohamed
+
+⚒️ **Technologies Used:**
+- Front-end: React 19, Vite, Bootstrap 5, React Router
+- Back-end: Node.js, Express 5
+- Database: MongoDB Atlas (Mongoose)
+- Auth: JWT, bcryptjs
+- Products data: DummyJSON API
+- State: Context API (CartContext, WishlistContext), localStorage
+
+🎯 **Project Objectives:**
+- Build a full-stack e-commerce site as the DEPI graduation project (React front-end track)
+- Give users a smooth shopping flow: browse, search, filter, cart, checkout
+- Secure sign up and login with hashed passwords and JWT
+- Save accounts, carts, wish lists and orders online in MongoDB Atlas
+
+📦 **Project Scope:**
+- Sign up / log in
+- 8 departments, 190+ products with images, reviews, stock and related products
+- Search, sort, "on sale" filter and pagination
+- Product details with image gallery
+- Cart and wish list (local + database, merged on login)
+- Protected checkout and orders page, payment is cash on delivery
+
+📅 **Project Plan (5 Weeks):**
+- Week 1: Requirements, UI design and project setup
+- Week 2: Product pages, search and filters
+- Week 3: Cart and wish list
+- Week 4: Back-end, authentication and MongoDB
+- Week 5: Checkout, orders, testing and deployment
+
+🔗 **Project Link:** https://omnimart-shop.vercel.app/ | https://github.com/zyqww0/OMNIMART
+
+---
+
+## Technical Details
 
 An e-commerce website built as a DEPI graduation project (React front-end track).
 Shoppers can browse eight departments, search, save favourites, fill a cart,
